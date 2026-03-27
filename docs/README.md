@@ -1,6 +1,6 @@
 # LearnTrack
 
-Console-based Student & Course Management System built with Core Java.
+Console-based Student, Course and Enrollment Management System built with Core Java.
 
 ## Features
 - Student management (add, list, find, deactivate)
